@@ -3,7 +3,7 @@ Welcome to the radiolog wiki!
 A quick explanation of this repo and how to navigate it:
 
 1. I am new to GitHub.  Please go easy on me, and I will do my best to help you help us!
-While this code has been in use for a few years, and was intended to be open source from the start, I didn't put in on GitHub until recently, and didn't move the issues from Google Sheets to actual GitHub issues until November 2016.  So, if anything is unclear or out of context, please let me know and I'll try to make things better ASAP.
+While this code has been in use for a few years, and was intended to be open source from the start, I didn't put in on GitHub until recently, and didn't move the issues from Google Sheets to actual GitHub issues until November 19, 2016.  So, if anything is unclear or out of context, please let me know and I'll try to make things better ASAP.
 
 2. Issues are categorized by topic using Milestones.  In the Issues page, hit the Milestones tab to see all the categories and view the issues within one of those Milestones.
 
