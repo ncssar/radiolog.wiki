@@ -14,6 +14,7 @@ After you have all the files from this repo, and all the above prerequisites are
 
 Path to the logo that, if the file exists, will appear in the top left of generated printouts:
 self.printLogoFileName="radiolog_logo.jpg"
+(Note that this file is intentionally not part of the repo, to make sure that only NCSSAR will be using the NCSSAR logo; each SAR group should use their own logo.)
 
 Filename (in the same directory as radiolog.py) of fillable clue report PDF:
 self.fillableClueReportPdfFileName="clueReportFillable.pdf"
