@@ -1,5 +1,7 @@
 Welcome to the radiolog wiki!
 
+See the latest installation instructions [here](https://github.com/ncssar/radiolog/wiki/Installation).
+
 A quick explanation of this repo and how to navigate it:
 
 1. I am new to GitHub.  Please go easy on me, and I will do my best to help you help us!
